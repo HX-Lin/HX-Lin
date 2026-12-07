@@ -6,6 +6,16 @@
 
 ## 代表项目
 
+### Box2AI Robotics · 团队项目
+
+| 项目 | 我的公开贡献 |
+| --- | --- |
+| **[Box2Robot](https://github.com/box2ai-robotics/box2robot)** · 具身 AI 平台 | 为 GPU Worker 接入 [Diffusion Transformer](https://github.com/box2ai-robotics/box2robot/commit/5ca5b467613360174326e56eb5e4f255820021b5)，并让不同训练任务[复用已转换的 LeRobot 数据集](https://github.com/box2ai-robotics/box2robot/commit/cb1c977a9c0a5eff034d23f1259559e2b56b9711)。 |
+| **[LeRobot Kinematics](https://github.com/box2ai-robotics/lerobot-kinematics)** · SO-100 机械臂运动学 | [贡献了逆运动学代码和 MuJoCo 仿真示例](https://github.com/box2ai-robotics/lerobot-kinematics/commit/9e4ac095aed829a08773a2427c54baaea5ca0f82)。 |
+| **[JoyCon Robotics](https://github.com/box2ai-robotics/joycon-robotics)** · Joy-Con 遥操作 | [更新了 Nintendo HID 驱动的头文件兼容性](https://github.com/box2ai-robotics/joycon-robotics/commit/6f87e3b7055c1defd63d139df8b24c571825b938)，适配 Linux 6.12 的头文件变更。 |
+
+### 个人项目
+
 <table>
   <tbody>
     <tr>
@@ -38,4 +48,3 @@
 ## 正在探索
 
 怎样让角色的动作和表情在 CPU 上实时跑起来，同时把模型训练和桌面运行分开？目前通过 [Iroha Desk](https://github.com/HX-Lin/iroha-desk) 和 [Motion JEPA](https://github.com/HX-Lin/iroha-motion-jepa) 把这两部分接起来。
-
