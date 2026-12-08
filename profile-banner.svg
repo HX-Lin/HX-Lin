@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" height="290" role="img" aria-labelledby="title">
-<title id="title">HX-Lin — Linux, local AI, real-time 3D</title>
+<title id="title">HX-Lin — Embodied AI &amp; Robotics</title>
 <defs>
 <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#101525"/><stop offset="1" stop-color="#201737"/></linearGradient>
 <radialGradient id="glow"><stop stop-color="#6953aa" stop-opacity=".48"/><stop offset="1" stop-color="#211b3d" stop-opacity="0"/></radialGradient>
@@ -11,10 +11,10 @@
 <rect width="860" height="290" fill="url(#bg)"/><ellipse cx="625" cy="145" rx="270" ry="228" fill="url(#glow)"/>
 <path d="M455 0h405v290H455z" fill="url(#grid)"/><path d="M0 246H860" stroke="#a795dd" stroke-opacity=".25"/>
 <path d="M36 48h20" stroke="#77f0d8" stroke-width="2"/>
-<text x="65" y="53" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#bcb2d9">PROJECT LOG</text>
+<text x="65" y="53" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3" fill="#bcb2d9">ROBOTICS PROJECTS</text>
 <text x="32" y="151" font-family="sans-serif" font-size="96" font-weight="800" letter-spacing="-6" fill="#f6f0ff">HX-Lin<tspan fill="#bda6ff">.</tspan></text>
-<text x="38" y="193" font-family="sans-serif" font-size="25" fill="#d8ccf2">Linux · Local AI · Real-time 3D</text>
-<text x="38" y="272" font-family="monospace" font-size="15" letter-spacing="2" fill="#c8baf0">MOTION / DESKTOP / TOOLS</text>
+<text x="38" y="193" font-family="sans-serif" font-size="25" fill="#d8ccf2">Embodied AI &amp; Robotics</text>
+<text x="38" y="272" font-family="monospace" font-size="15" letter-spacing="2" fill="#c8baf0">TELEOP / SIMULATION / LEARNING</text>
 <g fill="none" stroke-width="1.4">
 <ellipse cx="662" cy="136" rx="151" ry="65" transform="rotate(-20 662 136)" stroke="#a383f2" opacity=".64"/>
 <ellipse cx="662" cy="136" rx="120" ry="81" transform="rotate(36 662 136)" stroke="#8de5dc" opacity=".43"/>
