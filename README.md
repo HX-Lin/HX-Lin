@@ -34,14 +34,6 @@
         <code>Python</code> <code>ONNX</code> <code>CPU inference</code>
       </td>
     </tr>
-    <tr>
-      <td align="center"><img src="./profile-ksa-zhhans-linux.svg" width="88" alt=""></td>
-      <td>
-        <strong><a href="https://github.com/HX-Lin/KSA-ZhHans-Linux">KSA 简体中文 · Linux</a></strong><br>
-        为原生 Linux 版 KSA 适配的简体中文本地化项目。<br>
-        <code>Linux</code> <code>Localization</code>
-      </td>
-    </tr>
   </tbody>
 </table>
 
