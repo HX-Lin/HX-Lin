@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="./profile-banner.svg" width="860" alt="HX-Lin · Linux · Local AI · Real-time 3D">
+  <img src="./profile-banner.svg" width="860" alt="HX-Lin · Embodied AI &amp; Robotics">
 </p>
 
-我在 Linux 上做本地 AI 和 3D 交互：把对话、语音和动作接进桌面角色，也做一些让 Linux 更好用的小工具。
+我关注具身智能与机器人学习，主要做机械臂遥操作、运动学与仿真，以及机器人策略的数据处理与训练。
 
 ## 代表项目
 
@@ -47,4 +47,4 @@
 
 ## 正在探索
 
-怎样让角色的动作和表情在 CPU 上实时跑起来，同时把模型训练和桌面运行分开？目前通过 [Iroha Desk](https://github.com/HX-Lin/iroha-desk) 和 [Motion JEPA](https://github.com/HX-Lin/iroha-motion-jepa) 把这两部分接起来。
+我想把遥操作采集、仿真验证和策略训练串起来，让同一批演示数据能复用，也让训练出的策略更容易在真机上验证。
